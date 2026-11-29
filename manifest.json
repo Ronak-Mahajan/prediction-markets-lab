@@ -1,11 +1,11 @@
 {
  "schema": 1,
- "updated": "2026-11-28T23:46:57+00:00",
- "snapshot_count": 312,
+ "updated": "2026-11-29T07:42:13+00:00",
+ "snapshot_count": 313,
  "first": "data/20260911/1539Z.json.gz",
- "last": "data/20261128/2344Z.json.gz",
- "total_bytes": 1024082640,
- "manifest_sha256": "5777e277d63bbeb248a4274c16e27d8d9ead7d5172a8b934ec916b59972e2904",
+ "last": "data/20261129/0740Z.json.gz",
+ "total_bytes": 1027649655,
+ "manifest_sha256": "744075af4cd151043742c32e9a52aaa1dac560c7c961a66ee7d5d74c69e17e67",
  "blobs": {
   "data/20260911/1539Z.json.gz": {
    "sha256": "b62b59593ebcef0a57f2b375f4fd7e265ad84d77479a7abb0f6c556a1b0d694e",
@@ -1254,6 +1254,10 @@
   "data/20261128/2344Z.json.gz": {
    "sha256": "d462fabfadbc07022a261ba505178cb9e97f587646c3323f476cc295ff4c66f3",
    "bytes": 3590332
+  },
+  "data/20261129/0740Z.json.gz": {
+   "sha256": "eeef0b8e61f7c7f64a45b8c42d7386c1e5fe9c1a433ef62c7c47a29d5e7ef48b",
+   "bytes": 3567015
   }
  }
 }
