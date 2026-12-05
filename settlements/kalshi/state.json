@@ -2,10 +2,10 @@
  "backfill_cursor": "2026-08-23T00:00:00+00:00",
  "backfilled": true,
  "last_cap_hit": false,
- "last_kept": 8921,
+ "last_kept": 23403,
  "last_mode": "incremental",
- "last_pages": 110,
- "last_run": "2026-12-04T06:23:37+00:00",
- "last_scanned": 109456,
- "watermark": "2026-12-04T06:23:34+00:00"
+ "last_pages": 131,
+ "last_run": "2026-12-05T14:44:46+00:00",
+ "last_scanned": 130875,
+ "watermark": "2026-12-05T14:44:14+00:00"
 }
