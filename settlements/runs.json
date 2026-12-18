@@ -4288,5 +4288,44 @@
     "seconds": 0.2
    }
   }
+ },
+ {
+  "errors": {},
+  "t": "2026-12-18T11:39:48+00:00",
+  "venues": {
+   "kalshi": {
+    "backfill_cursor": "2026-08-23T00:00:00+00:00",
+    "backfill_pages": 0,
+    "backfill_windows": 0,
+    "backfilled": true,
+    "cap_hit": false,
+    "head_pages": 110,
+    "kept": 22538,
+    "mode": "incremental",
+    "scanned": 109097,
+    "seconds": 34.0
+   },
+   "manifold": {
+    "candidates": 49,
+    "capped": false,
+    "polled": 49,
+    "resolved": 2,
+    "seconds": 14.1
+   },
+   "polymarket": {
+    "candidates": 5081,
+    "capped": false,
+    "closed_seen": 1035,
+    "new_records": 214,
+    "requests": 255,
+    "seconds": 54.8
+   },
+   "predictit": {
+    "known_contracts": 1693,
+    "live_contracts": 548,
+    "new_inferred": 0,
+    "seconds": 0.1
+   }
+  }
  }
 ]
